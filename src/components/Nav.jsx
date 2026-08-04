@@ -1,10 +1,13 @@
+// src/components/Nav.jsx
+import { Link } from "react-router"
 const Nav = () => {
   return (
     <nav>
-      <h1>hello</h1>
+      <ul>
+        <li><Link to='/sign-up'>Sign Up</Link></li>
+      </ul>
     </nav>
   )
 }
 
 export default Nav
-
